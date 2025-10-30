@@ -16,6 +16,10 @@ export const turtleIcon = new LabIcon({
   svgstr: rdfSvg.replace('RDF', 'TTL').replace(BASE_COLOR_CLASS, 'jp-icon-contrast1'),
   name: `${NS}:turtle`,
 });
+export const shaclIcon = new LabIcon({
+  svgstr: rdfSvg.replace('RDF', 'SHACL').replace(BASE_COLOR_CLASS, 'jp-icon-contrast1'),
+  name: `${NS}:shacl`,
+});
 export const sparqlIcon = new LabIcon({
   svgstr: rdfSvg.replace('RDF', 'SPARQL'),
   name: `${NS}:sparql`,

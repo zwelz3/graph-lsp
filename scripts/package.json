@@ -5,6 +5,7 @@
     "sql-language-server": "^0.12.0",
     "stardog-graphql-language-server": "^2.0.0",
     "turtle-language-server": "^3.0.0",
+    "shacl-language-server": "^1.6.0",
     "vscode-json-languageserver-bin": "^1.0.1",
     "yaml-language-server": "^0.15.0"
   }

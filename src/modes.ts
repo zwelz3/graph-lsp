@@ -21,6 +21,7 @@ import {
 export async function installModes(_CodeMirror: any) {
   // await import('codemirror/mode/turtle/turtle');
   // await import('codemirror/mode/sparql/sparql');
+  // await import('codemirror/mode/shacl/shacl');
 
   /**
    * The GraphQL mode is defined as a tokenizer along with a list of rules, each

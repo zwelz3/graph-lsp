@@ -191,6 +191,7 @@ BUNDLED_SERVERS = [
     "turtle-language-server",
     "stardog-graphql-language-server",
     "sparql-language-server",
+    "shacl-language-server",
 ]
 
 # robot testing

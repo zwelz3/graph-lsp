@@ -6,9 +6,16 @@ import { ICodeMirror, Mode } from '@jupyterlab/codemirror';
 import {
   ILSPCodeExtractorsManager,
   ILSPFeatureManager,
-} from '@krassowski/jupyterlab-lsp';
+} from '@jupyter-lsp/jupyterlab-lsp';
 import { graphExtractors } from './extractors';
-import { PLUGIN_ID, graphqlIcon, sparqlIcon, sparulIcon, turtleIcon } from './tokens';
+import {
+  PLUGIN_ID,
+  graphqlIcon,
+  sparqlIcon,
+  sparulIcon,
+  turtleIcon,
+  shaclIcon,
+} from './tokens';
 
 export const plugin: JupyterFrontEndPlugin<void> = {
   id: PLUGIN_ID,
@@ -49,6 +56,12 @@ export const plugin: JupyterFrontEndPlugin<void> = {
       mimeTypes: ['text/turtle'],
       extensions: ['.ttl'],
       icon: turtleIcon,
+    });
+    app.docRegistry.addFileType({
+      name: 'SHACL',
+      mimeTypes: ['text/turtle'],
+      extensions: ['.shapes'],
+      icon: shaclIcon,
     });
 
     /* install lsp extractors for magics */

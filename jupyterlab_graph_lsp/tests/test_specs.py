@@ -4,10 +4,10 @@
 import pytest
 from jupyter_lsp.schema import LANGUAGE_SERVER_SPEC
 
-from jupyterlab_graph_lsp.specs import graphql, sparql, turtle
+from jupyterlab_graph_lsp.specs import graphql, shacl, sparql, turtle
 
 
-@pytest.mark.parametrize("spec", [graphql, sparql, turtle])
+@pytest.mark.parametrize("spec", [graphql, sparql, turtle, shacl])
 def test_spec(spec):
     """is the spec a thing?"""
     LANGUAGE_SERVER_SPEC.validate(spec)

@@ -4,7 +4,7 @@
 import {
   IForeignCodeExtractorsRegistry,
   RegExpForeignCodeExtractor,
-} from '@krassowski/jupyterlab-lsp';
+} from '@jupyter-lsp/jupyterlab-lsp';
 
 export const graphExtractors: IForeignCodeExtractorsRegistry = {
   // general note: to match new lines use [^] instead of dot, unless the target is ES2018, then use /s
@@ -22,6 +22,13 @@ export const graphExtractors: IForeignCodeExtractorsRegistry = {
       foreign_capture_groups: [3],
       is_standalone: true,
       file_extension: 'ttl',
+    }),
+    new RegExpForeignCodeExtractor({
+      language: 'shacl',
+      pattern: '^%%(shacl)( .*?)?\n([^]*)',
+      foreign_capture_groups: [3],
+      is_standalone: true,
+      file_extension: 'shapes',
     }),
     new RegExpForeignCodeExtractor({
       language: 'graphql',

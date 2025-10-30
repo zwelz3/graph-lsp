@@ -5,11 +5,13 @@
 # Distributed under the terms of the Modified BSD License.
 
 from .graphql_language_server import GRAPHQLLanguageServer
+from .shacl_language_server import ShaclLanguageServer
 from .sparql_language_server import SPARQLLanguageServer
 from .turtle_language_server import TurtleLanguageServer
 
 graphql = GRAPHQLLanguageServer()
 sparql = SPARQLLanguageServer()
 turtle = TurtleLanguageServer()
+shacl = ShaclLanguageServer()
 
-__all__ = ["graphql", "sparql", "turtle"]
+__all__ = ["graphql", "sparql", "turtle", "shacl"]
